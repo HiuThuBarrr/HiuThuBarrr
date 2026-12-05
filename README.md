@@ -1,52 +1,58 @@
 <div align="center">
-  <!-- Japanese & English Typing Banner -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&lines=Kon'nichiwa!+Welcome+to+my+digital+space+(%E2%97%95%E2%80%BF%E2%97%95%E2%9C%BF);Focused+on+clean+code+%26+solid+architecture+(%E2%8C%90%E2%96%A0_%E2%96%A0);Powered+by+caffeine%2C+lo-fi+beats+%26+anime+~(^-^)~" alt="Typing SVG" />
+  <!-- Anime & Aesthetic Typing Header -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=F4A4C0&center=true&vCenter=true&width=600&lines=ようこそ+%E2%80%94+Welcome+to+my+quiet+corner+(%E2%97%95%E2%80%BF%E2%97%95%E2%9C%BF);Somewhere+between+pixels%2C+logic+%26+anime+~(^-^)~;Taking+things+one+step+at+a+time+(+%E2%80%A2%CC%80_%E2%80%A2%CC%81+)" alt="Typing SVG" />
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Vibe-Anime_%26_Code-ff69b4?style=for-the-badge&logo=myanimelist&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mode-Serious_Developer-9b59b6?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Visitors&color=ff69b4&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Space-Digital_Sanctuary-ffb7c5?style=flat-square&labelColor=2b2d42" />
+  <img src="https://img.shields.io/badge/Focus-Steady_%26_Serious-a29bfe?style=flat-square&labelColor=2b2d42" />
+  <img src="https://img.shields.io/badge/Mood-Lo--fi_%26_Anime-fd79a8?style=flat-square&labelColor=2b2d42" />
 </p>
 
 ---
 
-### 🌸 自己紹介 / About Me `(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧`
+### 🎐 プロフィール / Character Card `(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧`
 
-> *"Off-duty: relaxing with anime & kaomoji. On-duty: 100% locked into clean code and problem-solving."* `( •̀_•́ )ง`
+> *"Quietly figuring things out. Serious when focused, relaxed when off-duty."* `( •̀_•́ )ง`
 
-- 🔭 **I’m currently working on:** Building scalable projects and refining user experiences `(ง •̀_•́)ง`
-- 👯 **I’m looking to collaborate on:** Open-source tools and creative software solutions `( ^_^)／＼(^_^ )`
-- 🤝 **I’m looking for help with:** System design, performance optimization, and cloud infrastructure `(・_・;)`
-- 🌱 **I’m currently learning:** Diving deeper into modern frameworks and software architecture `φ(．．;)`
-- 💬 **Ask me about:** Coding, debugging workflows, or great anime recommendations for the weekend `( •̀ ω •́ )✧`
-- ⚡ **Fun fact:** True coding focus unlocks only with coffee and a good anime lo-fi playlist `ヾ(⌐■_■)ノ♪`
+| Attribute | Details |
+| :--- | :--- |
+| **Status** | Exploring & building at my own pace `φ(．．;)` |
+| **Vibe** | Japanese aesthetics, kaomoji & late-night focus `(☆▽☆)` |
+| **Interests** | Visual storytelling, clean interfaces & creative logic `( ^_^)／` |
+| **Weakness** | Getting lost in anime rabbit holes after finishing a task `(・_・;)` |
 
 ---
 
-### 🛠️ 技術スタック / Tech Stack `( •̀_•́ )ง`
+### 🎒 持ち物 / Inventory `( •̀ ω •́ )✧`
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,git,docker,vscode&theme=dark" />
+*Not a master of anything yet — just a collection of tools I've picked up along the way:*
+
+**Code & Logic** `(ง •̀_•́)ง`
+<p>
+  <img src="https://skillicons.dev/icons?i=py,cs,html,css,js&theme=dark" />
+</p>
+
+**Creative & Design (Adobe Suite)** `(ﾉ´ヮ`)ﾉ*: ･ﾟ`
+<p>
+  <img src="https://skillicons.dev/icons?i=ps,ai,pr,ae&theme=dark" />
+</p>
+
+**Workspaces** `ヾ(⌐■_■)ノ♪`
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio&theme=dark" />
 </p>
 
 ---
 
-### 📊 開発統計 / GitHub Stats `(☆▽☆)`
+### 🍵 最近のメモ / Current Log
 
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=synthwave&include_all_commits=true&count_private=true&border_color=ff69b4"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=6&theme=synthwave&border_color=ff69b4"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=synthwave&border_color=ff69b4" alt="GitHub Streak" />
-</div>
+- 🌱 **Exploring:** Improving step-by-step in both logic and visual design.
+- 🎨 **Creating:** Mixing simple web/software concepts with a clean aesthetic.
+- 💬 **Say hi:** Always open to chill chats about anime, design, or learning new things `(づ｡◕‿‿◕｡)づ`
 
 ---
 
 <div align="center">
-  <p><i>"Code like a pro, chill like an otaku." — 継続は力なり (Continuity is power)</i> (づ｡◕‿‿◕｡)づ</p>
+  <sub><i>「一歩ずつ、着実に。」 — Step by step, steadily.</i> (´｡• ᵕ •｡`) ♡</sub>
 </div>
