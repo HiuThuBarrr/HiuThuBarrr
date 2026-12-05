@@ -1,8 +1,9 @@
 <div align="center">
-  <!-- Anime & Aesthetic Typing Header -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=F4A4C0&center=true&vCenter=true&width=600&lines=ようこそ+%E2%80%94+Welcome+to+my+quiet+corner+(%E2%97%95%E2%80%BF%E2%97%95%E2%9C%BF);Somewhere+between+pixels%2C+logic+%26+anime+~(^-^)~;Taking+things+one+step+at+a+time+(+%E2%80%A2%CC%80_%E2%80%A2%CC%81+)" alt="Typing SVG" />
-</div>
 
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=F4A4C0&center=true&vCenter=true&width=550&lines=Welcome+to+my+quiet+corner.;Somewhere+between+pixels%2C+logic+%26+anime.;Taking+things+one+step+at+a+time." alt="Typing SVG" />
+
+  <p><b>ようこそ</b> (◕‿◕✿) ~ <i>Digital Sanctuary</i> ~(^-^)~</p>
+</div>
 <p align="center">
   <img src="https://img.shields.io/badge/Space-Digital_Sanctuary-ffb7c5?style=flat-square&labelColor=2b2d42" />
   <img src="https://img.shields.io/badge/Focus-Steady_%26_Serious-a29bfe?style=flat-square&labelColor=2b2d42" />
