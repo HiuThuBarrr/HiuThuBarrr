@@ -27,14 +27,14 @@
 
 ### 🎒 持ち物 / Inventory `( •̀ ω •́ )✧`
 
-*Not a master of anything yet — just a collection of tools I've picked up along the way:*
+*Not a master of anything yet - just a collection of tools I've picked up along the way:*
 
 **Code & Logic** `(ง •̀_•́)ง`
 <p>
   <img src="https://skillicons.dev/icons?i=py,cs,html,css,js&theme=dark" />
 </p>
 
-**Creative & Design (Adobe Suite)** `(ﾉ´ヮ`)ﾉ*: ･ﾟ`
+**Creative & Design** `(ﾉ´ヮ`)ﾉ*: ･ﾟ`
 <p>
   <img src="https://skillicons.dev/icons?i=ps,ai,pr,ae&theme=dark" />
 </p>
